@@ -66,12 +66,11 @@ Basic UI (no advanced animations or real-time streaming)
 
 Deepgram API key is exposed in client code (fine for prototype, not production)
 
-## Demo
+## 🎥 Demo Video
 
 ---
+Watch the demo here:  
+[https://drive.google.com/wispr-clone-mahaswettha](https://drive.google.com/file/d/1uSxNdGHf6813HXpDrZzwjruZFT8GMYZz/view?usp=drive_link)
+Note: Google Drive may default to 360p.  
+Please switch to 720p or higher for best clarity.
 
-Record audio using Start → optionally Pause/Resume → Stop
-
-Transcription appears in the textarea
-
-Click Copy Text to copy transcript to clipboard
